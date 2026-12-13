@@ -1,6 +1,6 @@
 # mymeter
 
-A first0time project, mant to be a port of rainmeter to linux. 
+A first time project, meant to be a port of rainmeter to linux. 
 
 
 
