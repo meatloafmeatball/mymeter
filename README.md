@@ -1,8 +1,8 @@
 # mymeter
 
-Rainmeter-compatible system monitor for Linux. Rust + nannou.
+alright!! this is my first work on a program to replicate rainmeter for linux!! lets see how i do.
 
 ## Build
 ```
-cargo run
+run : cargo run
 ```
